@@ -50,3 +50,10 @@ A curated list of tools and resources for indie hackers
 - [MicroConf](https://youtube.com/c/MicroConf/videos)
 - [Florin Pop](https://youtube.com/c/FlorinPop/videos)
 - [Justin Jackson](https://youtube.com/c/JustinJackson/videos)
+
+## 💡 Idea Databases & Market Research
+
+- [50 Validated Micro-SaaS Ideas (2026)](https://davidames0523.github.io/microsaas-ideas/) - Data-backed niches with real revenue numbers, competition analysis, and build estimates. 50 hand-researched ideas in PDF + CSV. $1.
+- [StartupIdeasDB](https://startupideasdb.com/) - 12,000+ validated problems sourced from Reddit, Upwork, and App Store reviews
+- [NicheCheck](https://nichecheck.com/) - Micro-SaaS ideas with market size estimates and competition levels
+- [IdeaProof](https://ideaproof.io/) - 50 micro-SaaS ideas with real revenue data
