@@ -23,6 +23,7 @@ A curated list of tools and resources for indie hackers
 - [Indie Hackers](https://indiehackers.com)
 - [Hacker News](https://news.ycombinator.com)
 - [Product Hunt](https://producthunt.com)
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [Wip](https://wip.co)
 - [Ramen Club](https://ramenclub.so/)
 - [Makerlog](https://getmakerlog.com/)
